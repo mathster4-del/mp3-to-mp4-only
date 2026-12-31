@@ -1,0 +1,6 @@
+{
+  "name": "AudioToMP4",
+  "description": "Ultra-fast universal audio to MP4 video converter powered by FFmpeg with album art, custom image, and solid color backgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
